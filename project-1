@@ -1,1 +1,49 @@
+BASIC PROJECT TO LEARN WORKING: MAKING AN LED GLOW USING ARDUINO
 
+LED :
+
+stands for Light Emitting Diode.
+It is a semiconductor component that emits light when current flows through it in the correct direction.
+Unlike an ordinary resistor, an LED has polarity.
+That means it has two different terminals:
+- Anode: Positive side.
+- Cathode: Negative side.
+cathode-short leg [current leaves]
+anode-long leg [current enters]
+LEDs have a characteristic called forward voltage , ideally LEDs have 2V , consider you connect it to a 5V source , the rest 3V should be dropped to the series resistor orelse it will cause overflow and damage the LED.
+
+
+Components required :
+- Arduino Uno R3
+- Breadboard
+- One red LED
+- One resistor, preferably 330Ω or 470Ω
+- Two jumper wires
+- USB cable
+
+ARDUINO CODE:
+
+without blinking just continuous glowing:
+
+
+
+
+
+
+
+
+
+
+with blinking:
+
+void setup() {
+    pinMode(8, OUTPUT);
+}
+
+void loop() {
+    digitalWrite(8, HIGH);
+    delay(1000);
+
+    digitalWrite(8, LOW);
+    delay(1000);
+}
